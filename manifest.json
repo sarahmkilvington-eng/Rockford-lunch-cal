@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-25T17:25:16.591217Z",
+  "district": "rockfordschools",
+  "menu_type": "lunch",
+  "days_ahead": 28,
+  "schools": [
+    {
+      "slug": "belmont",
+      "name": "Belmont"
+    },
+    {
+      "slug": "cannonsburg",
+      "name": "Cannonsburg"
+    },
+    {
+      "slug": "crestwood",
+      "name": "Crestwood"
+    },
+    {
+      "slug": "east-rockford-middle-school",
+      "name": "East Rockford Middle School"
+    },
+    {
+      "slug": "edgerton-trails-elementary",
+      "name": "Edgerton Trails Elementary"
+    },
+    {
+      "slug": "pre-school",
+      "name": "Great Start"
+    },
+    {
+      "slug": "lakes",
+      "name": "Lakes"
+    },
+    {
+      "slug": "meadow-ridge",
+      "name": "Meadow Ridge"
+    },
+    {
+      "slug": "north-rockford-middle-school",
+      "name": "North Rockford Middle School"
+    },
+    {
+      "slug": "parkside",
+      "name": "Parkside Early Childhood Center"
+    },
+    {
+      "slug": "rockford-freshman-center",
+      "name": "Rockford Freshman Center"
+    },
+    {
+      "slug": "rockford-high-school",
+      "name": "Rockford High School"
+    },
+    {
+      "slug": "rogurewood",
+      "name": "Roguewood"
+    },
+    {
+      "slug": "rva",
+      "name": "RVA"
+    },
+    {
+      "slug": "valley-view",
+      "name": "Valley View"
+    }
+  ]
+}
