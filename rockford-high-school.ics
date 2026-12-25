@@ -7,98 +7,98 @@ X-WR-CALNAME:Rockford High School Lunch Menu
 X-WR-CALDESC:Lunch menus for Rockford High School.
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-04@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Detroit Style Pepperoni Pizza
 DESCRIPTION:Full menu:\nBLT  Panini\nDetroit Style Pepperoni Pizza\nCheese Pizza\nPepperoni Pizza\nSweet & Sour Chicken  w/  Brown Rice\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-05@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:KFC Bowl
 DESCRIPTION:Full menu:\nKFC Bowl\nSalisbury Steak\nMashed potatoes & Gravy\nCheese Pizza\nPepperoni Pizza\nSweet & Sour Chicken  w/  Brown Rice\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-06@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Sausage \, Egg and Cheese Bagel
 DESCRIPTION:Full menu:\nSausage \, Egg and Cheese Bagel\nBreakfast Burrito\nCheese Pizza\nPepperoni Pizza\nSweet & Sour Chicken  w/  Brown Rice\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-07@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Cheese Tortillini
 DESCRIPTION:Full menu:\nBlacken  Chicken Alfredo\nCheese Tortillini\nCheese Pizza\nPepperoni Pizza\nSweet & Sour Chicken  w/  Brown Rice\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-08@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Turkey & Cheese Sub
 DESCRIPTION:Full menu:\nThree Meat Sub\nCheese Pizza\nPepperoni Pizza\nSweet & Sour Chicken  w/  Brown Rice\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-11@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:French Dip Sandwich
 DESCRIPTION:Full menu:\nFrench Dip Sandwich\nTaco Salad\nCheese Pizza\nPepperoni Pizza\nTeriyaki Chicken with Rice\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-12@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Turkey & Cheese Sub
 DESCRIPTION:Full menu:\nSpicy Boneless Wings\nFootlong Hotdog\nCheese Pizza\nPepperoni Pizza\nTeriyaki Chicken with Rice\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-13@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Bratwurst
 DESCRIPTION:Full menu:\nBratwurst\nCheese Pizza\nPepperoni Pizza\nTeriyaki Chicken with Rice\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-14@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Lasagna w/ Ground Beef
 DESCRIPTION:Full menu:\nLasagna w/ Ground Beef\nItalian Sub\nCheese Pizza\nPepperoni Pizza\nTeriyaki Chicken with Rice\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-15@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Spicy Thai Chicken wrap
 DESCRIPTION:Full menu:\nSpicy Thai Chicken wrap\nCheese Pizza\nPepperoni Pizza\nTeriyaki Chicken with Rice\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-19@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Chicken Pot Pie
 DESCRIPTION:Full menu:\nChicken Pot Pie\nGrilled Cheese Sandwich\nTomato Soup\nCheese Pizza\nPepperoni Pizza\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-20@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Club Sub
 DESCRIPTION:Full menu:\nClub Sub\nBuffalo Chicken Wrap\nCheese Pizza\nPepperoni Pizza\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-21@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Mini Corndog
 DESCRIPTION:Full menu:\nCheese Steak Quesadillas\nMini Corndog\nCheese Pizza\nPepperoni Pizza\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-high-school-2027-01-22@rockfordschools
-DTSTAMP:20261225T182644Z
+DTSTAMP:20261225T203027Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Pork Carnitas
 DESCRIPTION:Full menu:\nPork Carnitas\nPizza Sub\nCheese Pizza\nPepperoni Pizza\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub
