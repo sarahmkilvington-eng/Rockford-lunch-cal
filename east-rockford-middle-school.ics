@@ -7,107 +7,114 @@ X-WR-CALNAME:East Rockford Middle School Lunch Menu
 X-WR-CALDESC:Lunch menus for East Rockford Middle School.
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-04@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Chicken Filet Sandwich
 DESCRIPTION:Full menu:\nTomato Soup\nGrilled Cheese Sandwich\nThree Meat Sub\nPepperoni Pizza\nChicken Filet Sandwich\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-05@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Meat Lovers Pizza Villa Prima
 DESCRIPTION:Full menu:\nBaked Chicken Leg\nSalisbury Steak\nMashed potatoes & Gravy\nMeat Lovers Pizza Villa Prima\nChicken Filet Sandwich\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-06@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Chicken Alfredo
 DESCRIPTION:Full menu:\nChicken Alfredo\nLasagna w/ Ground Beef\nCheese Pizza\nChicken Filet Sandwich\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-07@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Corn Dog
 DESCRIPTION:Full menu:\nCorn Dog\nPizza Sub\nPepperoni Pizza\nChicken Filet Sandwich\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-08@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Double Cheese Pizza Villa
 DESCRIPTION:Full menu:\nChicken Fries\nBBQ Rib Sandwich\nDouble Cheese Pizza Villa\nChicken Filet Sandwich\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-11@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Jumbo Cheese Ravioli
 DESCRIPTION:Full menu:\nJumbo Cheese Ravioli\nMeatball Sub\nPepperoni Pizza\nTurkey\, Bacon Swiss on Pretzel Bun\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-12@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Turkey\, Bacon Swiss on Pretzel Bun
 DESCRIPTION:Full menu:\nMeat & Cheese Nachos\nPolish Dog\nCheese Pizza\nTurkey\, Bacon Swiss on Pretzel Bun\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-13@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Pulled Pork Sandwich
 DESCRIPTION:Full menu:\nPulled Pork Sandwich\nBuffalo Chicken Wrap\nMeat Lovers Pizza Villa Prima\nTurkey\, Bacon Swiss on Pretzel Bun\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-14@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Turkey\, Bacon Swiss on Pretzel Bun
 DESCRIPTION:Full menu:\nCheese & Chicken Quesadilla\nChicken Patty Sandwich\nPepperoni Pizza\nTurkey\, Bacon Swiss on Pretzel Bun\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-15@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Turkey\, Bacon Swiss on Pretzel Bun
 DESCRIPTION:Full menu:\nBeef Chili with Beans\nSoft Pretzel\nCuban Sandwich\nCheese Pizza\nTurkey\, Bacon Swiss on Pretzel Bun\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-19@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Turkey & Cheese Sub
 DESCRIPTION:Full menu:\nPopcorn Chicken\nPhilly Steak Sandwich\nCheese Pizza\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-20@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Sausage \, Egg and Cheese Bagel
 DESCRIPTION:Full menu:\nSausage \, Egg and Cheese Bagel\nBreakfast Burrito\nHashbrown Patty\nPepperoni Pizza\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-21@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Bacon Cheeseburger
 DESCRIPTION:Full menu:\nBacon Cheeseburger\nHot Dog\nPotato Rounds\nMeat Lovers Pizza Villa Prima\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-22@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Ham and Cheese Calzone
 DESCRIPTION:Full menu:\nHam and Cheese Calzone\nTurkey Bacon Sub\nDouble Cheese Pizza Villa\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:east-rockford-middle-school-2027-01-25@rockfordschools
-DTSTAMP:20261228T203311Z
+DTSTAMP:20261229T203737Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Hot Pocket
 DESCRIPTION:Full menu:\nSpaghetti & Meat Sauce\nHot Pocket\nPepperoni Pizza\nArby Style Roast Beef Sandwich\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
+END:VEVENT
+BEGIN:VEVENT
+UID:east-rockford-middle-school-2027-01-26@rockfordschools
+DTSTAMP:20261229T203737Z
+DTSTART;VALUE=DATE:20270126
+SUMMARY:Mini Corndog
+DESCRIPTION:Full menu:\nMini Corndog\nMacaroni & Cheese\nCheese Pizza\nArby Style Roast Beef Sandwich\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 END:VCALENDAR
