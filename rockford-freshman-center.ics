@@ -7,114 +7,121 @@ X-WR-CALNAME:Rockford Freshman Center Lunch Menu
 X-WR-CALDESC:Lunch menus for Rockford Freshman Center.
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-04@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Italian Sub
 DESCRIPTION:Full menu:\nGrilled Cheese Sandwich\nItalian Sub\nBBQ Chicken Pizza Villa Prima\nGeneral TSO's Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-05@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:French Dip Sandwich
 DESCRIPTION:Full menu:\nFrench Dip Sandwich\nChili Dog\nPepperoni Pizza\nGeneral TSO's Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-06@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Chicken Alfredo
 DESCRIPTION:Full menu:\nChicken Alfredo\nLasagna w/ Ground Beef\nMeat Lovers Pizza Villa Prima\nGeneral TSO's Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-07@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Corn Dog
 DESCRIPTION:Full menu:\nCorn Dog\nPizza Sub\nCheese Pizza\nGeneral TSO's Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-08@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Chicken Tenders
 DESCRIPTION:Full menu:\nChicken Tenders\nBBQ Rib Sandwich\nPepperoni Pizza\nGeneral TSO's Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-11@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Jumbo Cheese Ravioli
 DESCRIPTION:Full menu:\nJumbo Cheese Ravioli\nMeatball Sub\nBBQ Chicken Pizza Villa Prima\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-12@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Chicken Pot Pie
 DESCRIPTION:Full menu:\nChicken Pot Pie\nPolish Dog\nCheese Pizza\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-13@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Pulled Pork Sandwich
 DESCRIPTION:Full menu:\nPulled Pork Sandwich\nTurkey Bacon Sub\nMeat Lovers Pizza Villa Prima\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-14@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Turkey & Cheese Sub
 DESCRIPTION:Full menu:\nCheese & Chicken Quesadilla\nChicken Patty Sandwich\nPepperoni Pizza\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-15@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Turkey & Cheese Sub
 DESCRIPTION:Full menu:\nBeef Chili with Beans\nSoft Pretzel\nPolish Dog\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-19@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:General TSO's Chicken
 DESCRIPTION:Full menu:\nPopcorn Chicken\nPhilly Steak Sandwich\nPepperoni Pizza\nGeneral TSO's Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-20@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Sausage \, Egg and Cheese Bagel
 DESCRIPTION:Full menu:\nSausage \, Egg and Cheese Bagel\nBreakfast Burrito\nHashbrown Patty\nMeat Lovers Pizza Villa Prima\nGeneral TSO's Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-21@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Bacon Cheeseburger
 DESCRIPTION:Full menu:\nBacon Cheeseburger\nChili Dog\nPotato Rounds\nCheese Pizza\nGeneral TSO's Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-22@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:General TSO's Chicken
 DESCRIPTION:Full menu:\nSalisbury Steak\nBaked Chicken Leg\nMashed potatoes & Gravy\nPepperoni Pizza\nGeneral TSO's Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-25@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:French Bread Pizza
 DESCRIPTION:Full menu:\nSpaghetti & Meat Sauce\nFrench Bread Pizza\nBBQ Chicken Pizza Villa Prima\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 BEGIN:VEVENT
 UID:rockford-freshman-center-2027-01-26@rockfordschools
-DTSTAMP:20261229T203746Z
+DTSTAMP:20261230T235038Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Mini Corndog
 DESCRIPTION:Full menu:\nMini Corndog\nMacaroni & Cheese\nPepperoni Pizza\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
+END:VEVENT
+BEGIN:VEVENT
+UID:rockford-freshman-center-2027-01-27@rockfordschools
+DTSTAMP:20261230T235038Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:Chicken Fajita
+DESCRIPTION:Full menu:\nSloppy Joe\nChicken Fajita\nMeat Lovers Pizza Villa Prima\nOrange Chicken\nTurkey & Cheese Sub\nHam & Cheese Sub\nRoast Beef & Cheese Sub
 END:VEVENT
 END:VCALENDAR
