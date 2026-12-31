@@ -7,121 +7,128 @@ X-WR-CALNAME:Roguewood Lunch Menu
 X-WR-CALDESC:Lunch menus for Roguewood.
 BEGIN:VEVENT
 UID:rogurewood-2027-01-04@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Lunch Menu
 DESCRIPTION:Full menu:\nDetroit - Style Pizza  Cheese\nBaby Carrots\nApple Slices\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-05@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Hot Dog
 DESCRIPTION:Full menu:\nHot Dog\nCelery Sticks\nZee Zees Applesauce Cup\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-06@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Lunch Menu
 DESCRIPTION:Full menu:\nChicken Nuggets\nBroccoli Floret\nPears\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-07@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Lunch Menu
 DESCRIPTION:Full menu:\nLasagna Roll up\nCucumber\nPeaches\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-08@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Lunch Menu
 DESCRIPTION:Full menu:\nItalian Pull Apart Cheese Bread\nGrape Tomatoes\nOrange\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-11@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Lunch Menu
 DESCRIPTION:Full menu:\nPopcorn Chicken\nGreen Beans\nApple Slices\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-12@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Bosco Sticks
 DESCRIPTION:Full menu:\nBosco Sticks\nCucumber\nPineapple Chunks\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-13@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Lunch Menu
 DESCRIPTION:Full menu:\nPotato Rounds\nRed Seedless Grapes\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-14@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Ham &  Cheese Roll Up
 DESCRIPTION:Full menu:\nHam &  Cheese Roll Up\nGrape Tomatoes\nZee Zees Applesauce Cup\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-15@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Lunch Menu
 DESCRIPTION:Full menu:\nCorn\nOrange\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-19@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Lunch Menu
 DESCRIPTION:Full menu:\nGrape Tomatoes\nApple Slices\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-20@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Lunch Menu
 DESCRIPTION:Full menu:\nCheeseburger\nBaby Carrots\nPears\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-21@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Three Cheese Calzone
 DESCRIPTION:Full menu:\nThree Cheese Calzone\nMixed Vegetables\nPineapple Chunks\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-22@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Macaroni & Cheese
 DESCRIPTION:Full menu:\nMacaroni & Cheese\nBroccoli Floret\nPeaches\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-25@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Snack Wrap
 DESCRIPTION:Full menu:\nSnack Wrap\nCelery Sticks\nRed Seedless Grapes\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-26@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Mini  Confetti Pancakes
 DESCRIPTION:Full menu:\nMini  Confetti Pancakes\nSausage Link\nCucumber\nOrange\n1% Chocolate Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:rogurewood-2027-01-27@rockfordschools
-DTSTAMP:20261230T235040Z
+DTSTAMP:20261231T203105Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Turkey & Cheese Sub
 DESCRIPTION:Full menu:\nTurkey & Cheese Sub\nBaby Carrots\nZee Zees Applesauce Cup\n1% Chocolate Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:rogurewood-2027-01-28@rockfordschools
+DTSTAMP:20261231T203105Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Lunch Menu
+DESCRIPTION:Full menu:\nChicken Fries\nGrape Tomatoes\nPears\n1% Chocolate Milk
 END:VEVENT
 END:VCALENDAR
